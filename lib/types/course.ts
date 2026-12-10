@@ -1,0 +1,34 @@
+export interface CourseRecord {
+  readonly id: number;
+  readonly semester: string;
+  readonly college: string;
+  readonly department: string;
+  readonly grade: string;
+  readonly category: string;
+  readonly area: string;
+  readonly code: string;
+  readonly name: string;
+  readonly nameEn: string;
+  readonly professor: string;
+  readonly affiliation: string;
+  readonly room: string;
+  readonly schedulePeriod: string;
+  readonly scheduleTime: string;
+  readonly periodType: string;
+  readonly credits: number;
+  readonly hours: number;
+  readonly theory: number;
+  readonly practice: number;
+  readonly capacity: number;
+  readonly enrolled: number;
+  readonly enrolledMale: number;
+  readonly enrolledFemale: number;
+  readonly retake: number;
+  readonly classDivision: string;
+  readonly teachingMethod: string;
+  readonly intensive: string;
+  readonly grading: string;
+  readonly isForeign: boolean;
+  readonly days: readonly string[];
+  readonly startHours: readonly string[];
+}
